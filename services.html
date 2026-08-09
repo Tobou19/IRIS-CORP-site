@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nos services — IRIS CORP</title>
+<meta name="description" content="Sites web, applications mobiles, logiciels métiers, jeux vidéo, plateformes — découvrez toute la gamme de solutions numériques IRIS CORP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover class="active-nav">Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html" data-hover>Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover>À propos</a>
+      <a href="reseau.html" data-hover>Réseau</a>
+      <a href="contact.html" data-hover>Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>Nos services</p>
+      <h1 class="inner-title reveal-line">Une gamme complète de<br><em>solutions numériques</em></h1>
+      <p class="hero-sub reveal-line">Chaque projet est confié au profil le plus adapté de notre réseau, au Cameroun ou ailleurs dans le monde, pour le meilleur résultat, au meilleur coût, dans les meilleurs délais.</p>
+    </div>
+  </section>
+
+  <section class="section services-detail">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ ACTIVITÉS ACTUELLES</p>
+      <h2 class="section-title reveal">Ce que nous livrons aujourd'hui</h2>
+      <figure class="perspectives-image reveal">
+        <img src="https://images.unsplash.com/photo-1754039984985-ef607d80113a?auto=format&fit=crop&w=1400&q=70" alt="Poste de développement avec code affiché — outils numériques modernes" loading="lazy">
+        <figcaption>Des outils numériques modernes au service de chaque conception, du site vitrine à la plateforme complexe.</figcaption>
+      </figure>
+
+      <div class="service-row reveal">
+        <div class="service-row-num">01</div>
+        <div class="service-row-body">
+          <h3>Sites web</h3>
+          <p>Sites vitrines, institutionnels et marchands (e-commerce), pensés pour convertir et durer. De la simple présentation d'entreprise à la plateforme de vente en ligne complète.</p>
+          <ul class="tag-list"><li>Vitrine & institutionnel</li><li>E-commerce</li><li>Portails & extranets</li></ul>
+        </div>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-row-num">02</div>
+        <div class="service-row-body">
+          <h3>Applications mobiles</h3>
+          <p>Applications Android et iOS, sur mesure ou évolutives, conçues pour accompagner vos usagers partout où ils se trouvent.</p>
+          <ul class="tag-list"><li>Android natif</li><li>iOS natif</li><li>Cross-platform</li></ul>
+        </div>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-row-num">03</div>
+        <div class="service-row-body">
+          <h3>Logiciels métiers</h3>
+          <p>Logiciels pour ordinateurs adaptés aux besoins de gestion, de comptabilité ou de production de votre organisation.</p>
+          <ul class="tag-list"><li>Gestion</li><li>Comptabilité</li><li>Production & suivi</li></ul>
+        </div>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-row-num">04</div>
+        <div class="service-row-body">
+          <h3>Jeux vidéo</h3>
+          <p>Des jeux vidéo, du concept au développement, pour toutes les plateformes et tous les publics.</p>
+          <ul class="tag-list"><li>Concept & game design</li><li>Développement</li><li>Toutes plateformes</li></ul>
+        </div>
+      </div>
+      <div class="service-row reveal">
+        <div class="service-row-num">05</div>
+        <div class="service-row-body">
+          <h3>Plateformes diverses</h3>
+          <p>Marketplaces, outils collaboratifs, systèmes internes d'entreprise, et bien plus — toute plateforme numérique dont votre organisation a besoin.</p>
+          <ul class="tag-list"><li>Marketplaces</li><li>Outils collaboratifs</li><li>Systèmes internes</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section perspectives" id="perspectives">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ NOS PERSPECTIVES</p>
+      <h2 class="section-title reveal">Une gamme de services en expansion continue</h2>
+      <p class="body reveal" style="max-width:640px;margin-top:-30px;margin-bottom:56px;">IRIS CORP ne compte pas s'arrêter à ses activités actuelles. Notre ambition est d'élargir progressivement notre gamme pour accompagner nos clients sur le long terme.</p>
+      <div class="roadmap">
+        <div class="roadmap-item reveal"><span class="badge">À venir</span><h4>Cloud & hébergement</h4><p>Hébergement, migration et infogérance cloud.</p></div>
+        <div class="roadmap-item roadmap-item-fx reveal"><canvas class="matrix-fx" data-matrix></canvas><span class="badge">À venir</span><h4>Cybersécurité</h4><p>Audit, protection et sécurisation des systèmes numériques.</p></div>
+        <div class="roadmap-item reveal"><span class="badge">À venir</span><h4>Intelligence artificielle</h4><p>Intégration de l'IA et de l'automatisation dans vos process métiers.</p></div>
+        <div class="roadmap-item reveal"><span class="badge">À venir</span><h4>Formation</h4><p>Montée en compétences des talents numériques locaux.</p></div>
+        <div class="roadmap-item reveal"><span class="badge">À venir</span><h4>Maintenance & support</h4><p>Mises à jour et suivi continu des solutions livrées.</p></div>
+        <div class="roadmap-item reveal"><span class="badge">À venir</span><h4>Transformation digitale</h4><p>Accompagnement stratégique de votre passage au numérique.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-final">
+    <canvas id="networkSmall" class="network-canvas network-canvas-small"></canvas>
+    <div class="wrap cta-wrap" style="text-align:center;">
+      <p class="eyebrow-mono reveal light" style="justify-content:center;display:flex;">/ VOTRE PROJET</p>
+      <h2 class="cta-title reveal" style="margin:0 auto 40px;">Un projet en tête ? <em>Parlons-en.</em></h2>
+      <a href="contact.html" class="btn btn-fill reveal" data-hover>Démarrer un projet</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+</body>
+</html>

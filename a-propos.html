@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — IRIS CORP</title>
+<meta name="description" content="Notre mission à double sens, notre approche en 4 étapes et notre impact social au Cameroun et en Afrique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-hero-preset="globe">
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover>Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html" data-hover>Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover class="active-nav">À propos</a>
+      <a href="reseau.html" data-hover>Réseau</a>
+      <a href="contact.html" data-hover>Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>À propos</p>
+      <h1 class="inner-title reveal-line">Le pont entre <em>le talent</em><br>et l'opportunité</h1>
+      <p class="hero-sub reveal-line">IRIS CORP est une entreprise camerounaise qui a fait un choix simple : au lieu de chercher à tout produire elle-même, elle connecte.</p>
+    </div>
+  </section>
+
+  <section class="section who">
+    <div class="wrap who-grid">
+      <div class="who-label"><p class="eyebrow-mono reveal">/ NOTRE MISSION</p></div>
+      <div class="who-content">
+        <p class="lead reveal">Rapprocher les meilleurs profils informatiques, locaux et internationaux, des porteurs de projets camerounais et africains qui ont besoin de solutions numériques fiables, rapides et adaptées à leur réalité.</p>
+        <p class="body reveal">Et, dans le même mouvement, ouvrir aux informaticiens du Cameroun et du monde entier un accès à des opportunités de travail flexibles, rémunérées et sans contrainte géographique.</p>
+        <p class="quote reveal">« C'est une mission à double sens : chaque projet réalisé par IRIS CORP profite autant à celui qui avait un besoin numérique qu'à celui qui avait la compétence pour y répondre. »</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section world-section" id="reseau-mondial">
+    <div class="wrap world-grid">
+      <div class="world-copy">
+        <p class="eyebrow-mono reveal light">/ NOTRE RÉSEAU DANS LE MONDE</p>
+        <h2 class="section-title reveal" style="color:var(--white);">Un ancrage local, une portée mondiale</h2>
+        <p class="body reveal" style="color:#C3C9D6;">Faites pivoter le globe, zoomez (molette ou pincement) et cliquez un point pour explorer les zones où notre modèle connecte des talents informatiques aux besoins numériques. Douala reste notre point d'ancrage ; le réseau, lui, n'a pas de frontière.</p>
+        <div class="world-legend reveal">
+          <button class="legend-chip active" data-cat="siege" data-hover><span class="legend-dot" style="background:#3fe0d0;"></span>Siège — Douala</button>
+          <button class="legend-chip active" data-cat="afrique" data-hover><span class="legend-dot" style="background:#17beb0;"></span>Réseau Afrique</button>
+          <button class="legend-chip active" data-cat="international" data-hover><span class="legend-dot" style="background:#6c5ce7;"></span>Réseau international</button>
+        </div>
+        <p class="world-note">Illustration de la portée potentielle du réseau IRIS CORP — pas une liste de bureaux physiques.</p>
+        <figure class="world-image reveal">
+          <img src="https://images.unsplash.com/photo-1563968743333-044cef800494?auto=format&fit=crop&w=900&q=70" alt="Automatisation et robotique — symbole de la transformation numérique" loading="lazy">
+          <figcaption>La digitalisation et l'automatisation redessinent les métiers, partout dans le monde.</figcaption>
+        </figure>
+      </div>
+      <div class="world-canvas-wrap">
+        <canvas id="worldGlobe"></canvas>
+        <div class="globe-tooltip" id="globeTooltip"></div>
+        <div class="globe-card" id="globeCard"></div>
+        <p class="globe-zoom-hint" id="globeZoomHint">Vue mondiale — molette ou pincement pour zoomer</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="pull-quote-section">
+    <div class="wrap">
+      <p class="pull-quote reveal">« Seul on va plus vite, ensemble on va plus loin. »</p>
+      <p class="pull-quote-attr reveal">— proverbe africain</p>
+    </div>
+  </section>
+
+  <section class="section approche" id="approche">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ NOTRE APPROCHE</p>
+      <h2 class="section-title reveal">Comment ça marche</h2>
+      <div class="steps">
+        <div class="step reveal"><span class="step-num">01</span><h3>Vous exprimez votre besoin</h3><p>Quel qu'il soit. Un seul interlocuteur, aucune démarche technique à maîtriser.</p></div>
+        <div class="step reveal"><span class="step-num">02</span><h3>Nous sélectionnons le bon profil</h3><p>Mise en relation avec le ou les informaticiens les plus adaptés, au Cameroun ou à l'international.</p></div>
+        <div class="step reveal"><span class="step-num">03</span><h3>La réalisation est encadrée</h3><p>Développement, suivi, tests, livraison — menés avec rigueur du cadrage jusqu'au bout.</p></div>
+        <div class="step reveal"><span class="step-num">04</span><h3>Nous accompagnons après-livraison</h3><p>Support, évolutions et tranquillité d'esprit sur la durée.</p></div>
+      </div>
+      <div class="step-line" aria-hidden="true"><span id="stepFill"></span></div>
+    </div>
+  </section>
+
+  <section class="section benefits">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal light">/ NOTRE IMPACT</p>
+      <h2 class="section-title reveal" style="color:var(--white);">Un impact social réel</h2>
+      <p class="body reveal" style="color:#C3C9D6;max-width:680px;margin-top:-30px;">En multipliant les mises en relation, IRIS CORP contribue directement à la réduction du chômage : chaque compétence numérique inexploitée devient une opportunité de revenu, et chaque besoin non satisfait trouve enfin une réponse.</p>
+      <div class="impact-grid reveal">
+        <div class="impact-item"><h4>Un réseau local et mondial</h4><p>La proximité et la compréhension du contexte camerounais, combinées à l'accès à des compétences internationales.</p></div>
+        <div class="impact-item"><h4>Rapidité et flexibilité</h4><p>Une mise en relation pensée pour aller vite, sans lourdeur administrative.</p></div>
+        <div class="impact-item"><h4>Un accompagnement humain</h4><p>Un interlocuteur unique, du premier échange jusqu'au support après livraison.</p></div>
+        <div class="impact-item"><h4>Un impact social réel</h4><p>Chaque mission confiée est une opportunité de revenu, et un pas de plus contre le chômage.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section case-study">
+    <div class="wrap case-grid">
+      <div class="case-text reveal">
+        <p class="eyebrow-mono reveal">/ EXEMPLE DE RÉALISATION</p>
+        <h2 class="section-title reveal" style="margin-bottom:22px;">Un tableau de bord santé, conçu par le réseau</h2>
+        <p class="body reveal">Une structure de santé souhaitait suivre en un coup d'œil son activité — rendez-vous, dossiers patients, indicateurs clés — sans dépendre d'un outil générique mal adapté à son quotidien. Un développeur du réseau IRIS CORP a conçu un tableau de bord sur mesure, pensé pour son organisation réelle.</p>
+        <ul class="tag-list" style="margin-top:20px;">
+          <li>Logiciel métier</li><li>Secteur santé</li><li>Tableau de bord</li>
+        </ul>
+      </div>
+      <div class="case-visual reveal" aria-hidden="true">
+        <svg viewBox="0 0 420 300" class="case-svg">
+          <rect x="0" y="0" width="420" height="300" rx="14" fill="#141B30"/>
+          <rect x="24" y="24" width="130" height="70" rx="8" fill="#1A233E" stroke="#17BEB0" stroke-width="1"/>
+          <text x="36" y="50" fill="#8891A3" font-family="monospace" font-size="10">RENDEZ-VOUS</text>
+          <text x="36" y="76" fill="#3FE0D0" font-family="sans-serif" font-size="24" font-weight="700">128</text>
+          <rect x="166" y="24" width="130" height="70" rx="8" fill="#1A233E" stroke="#17BEB0" stroke-width="1"/>
+          <text x="178" y="50" fill="#8891A3" font-family="monospace" font-size="10">DOSSIERS ACTIFS</text>
+          <text x="178" y="76" fill="#3FE0D0" font-family="sans-serif" font-size="24" font-weight="700">742</text>
+          <rect x="308" y="24" width="88" height="70" rx="8" fill="#1A233E" stroke="#17BEB0" stroke-width="1"/>
+          <text x="320" y="50" fill="#8891A3" font-family="monospace" font-size="9">SATISFACTION</text>
+          <text x="320" y="76" fill="#3FE0D0" font-family="sans-serif" font-size="22" font-weight="700">96%</text>
+          <rect x="24" y="110" width="372" height="150" rx="8" fill="#1A233E" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+          <polyline points="44,220 90,190 136,205 182,150 228,170 274,120 320,140 366,100" fill="none" stroke="#17BEB0" stroke-width="2.5"/>
+          <circle cx="366" cy="100" r="4" fill="#3FE0D0"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-final">
+    <canvas id="networkSmall" class="network-canvas network-canvas-small"></canvas>
+    <div class="wrap cta-wrap" style="text-align:center;">
+      <p class="eyebrow-mono reveal light" style="justify-content:center;display:flex;">/ REJOIGNEZ L'AVENTURE</p>
+      <h2 class="cta-title reveal" style="margin:0 auto 40px;">Faire grandir le numérique, <em>au Cameroun et au-delà.</em></h2>
+      <div class="hero-actions reveal" style="justify-content:center;">
+        <a href="contact.html" class="btn btn-fill" data-hover>Démarrer un projet</a>
+        <a href="reseau.html" class="btn btn-ghost" data-hover>Rejoindre le réseau</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+</body>
+</html>

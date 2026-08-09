@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direct — Studio Live & Interviews | IRIS CORP</title>
+<meta name="description" content="IRIS LIVE : diffusez en direct façon réseau social avec tableau de bord de statistiques, basculez en mode interview avec bandeau éditable, explorez la carte mondiale des flux du numérique et la galerie des légendes de l'informatique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="direct.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover>Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover class="active-nav">Direct</a>
+      <a href="tarifs.html" data-hover>Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover>À propos</a>
+      <a href="reseau.html" data-hover>Réseau</a>
+      <a href="contact.html" data-hover>Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero" style="min-height:56vh;">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>IRIS LIVE — Studio de diffusion</p>
+      <h1 class="inner-title reveal-line">Diffusez, interviewez,<br><em>visualisez le monde</em> du numérique.</h1>
+      <p class="hero-sub reveal-line">Un studio de direct intégré façon réseau social, un mode interview professionnel, la carte vivante des flux IT mondiaux et la galerie des légendes qui ont façonné l'informatique — tout, sans backend, prêt à l'emploi.</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1 : LIVE STUDIO (Instagram-style) ============ -->
+  <section class="section live-studio" id="live">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ 01 — DIRECT</p>
+      <h2 class="section-title reveal-line">Un plateau de direct, <em>comme sur les réseaux sociaux.</em></h2>
+      <p class="body reveal" style="max-width:640px;margin-bottom:48px;">Lancez un direct depuis votre profil IRIS, suivez vos audiences en simultané et pilotez le plateau grâce à un tableau de bord de statistiques en temps réel — critère par critère.</p>
+
+      <div class="live-toolbar reveal">
+        <button class="live-mode-btn on" id="liveToggle">
+          <span class="rec-dot"></span>
+          <span id="liveToggleLabel">Direct en cours — Arrêter</span>
+        </button>
+        <div class="live-status" id="liveStatusText">En direct depuis 00:00</div>
+      </div>
+
+      <div class="ig-shell reveal">
+        <!-- Phone / stream mock -->
+        <div class="ig-phone">
+          <div class="ig-phone-notch"></div>
+          <div class="ig-topbar">
+            <div class="ig-live-badge"><span class="ig-live-dot"></span>DIRECT</div>
+            <div class="ig-viewers"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg><span id="igViewerCount">1 248</span></div>
+            <div class="ig-close">✕</div>
+          </div>
+          <div class="ig-video-area">
+            <div class="ig-video-fill"></div>
+            <div class="ig-comments" id="igComments"></div>
+            <div class="ig-bottom">
+              <div class="ig-host">
+                <img src="assets/logo-mark.png" alt="" class="ig-avatar">
+                <div>
+                  <p class="ig-host-name">iris_corp_live</p>
+                  <p class="ig-host-sub">Studio Douala · Réseau IT Afrique</p>
+                </div>
+                <button class="ig-follow">Suivre</button>
+              </div>
+              <div class="ig-reactions" id="igReactions"></div>
+              <div class="ig-input-row">
+                <input type="text" placeholder="Commenter…" disabled>
+                <span>❤️</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="ig-dashboard">
+          <div class="dash-head">
+            <h3>Tableau de bord — Direct en cours</h3>
+            <span class="dash-live-pill"><span class="ig-live-dot"></span>En direct · 00:<span id="dashTimer">00</span></span>
+          </div>
+
+          <div class="dash-kpis">
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Spectateurs actifs</p>
+              <p class="dash-kpi-value" id="kpiViewers">1 248</p>
+              <p class="dash-kpi-delta up">▲ 4.2%</p>
+            </div>
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Pic simultané</p>
+              <p class="dash-kpi-value" id="kpiPeak">2 013</p>
+              <p class="dash-kpi-delta up">▲ 12%</p>
+            </div>
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Interactions / min</p>
+              <p class="dash-kpi-value" id="kpiInteractions">96</p>
+              <p class="dash-kpi-delta up">▲ 7.8%</p>
+            </div>
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Taux de rétention</p>
+              <p class="dash-kpi-value" id="kpiRetention">78%</p>
+              <p class="dash-kpi-delta down">▼ 1.1%</p>
+            </div>
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Durée moyenne de visionnage</p>
+              <p class="dash-kpi-value" id="kpiWatchTime">6m 40s</p>
+              <p class="dash-kpi-delta up">▲ 3.4%</p>
+            </div>
+            <div class="dash-kpi">
+              <p class="dash-kpi-label">Taux de partage</p>
+              <p class="dash-kpi-value" id="kpiShareRate">5.9%</p>
+              <p class="dash-kpi-delta up">▲ 2.2%</p>
+            </div>
+          </div>
+
+          <div class="dash-charts">
+            <div class="dash-chart-card">
+              <p class="dash-chart-title">Audience en temps réel</p>
+              <svg viewBox="0 0 300 110" class="dash-line-chart" id="dashLineChart" preserveAspectRatio="none"></svg>
+            </div>
+            <div class="dash-chart-card">
+              <p class="dash-chart-title">Répartition par plateforme</p>
+              <div class="dash-bars" id="dashBars"></div>
+            </div>
+          </div>
+
+          <div class="dash-criteria">
+            <p class="dash-chart-title">Filtrer par critère</p>
+            <div class="dash-tags" id="dashTags">
+              <button class="dash-tag active" data-crit="pays">Pays</button>
+              <button class="dash-tag" data-crit="appareil">Appareil</button>
+              <button class="dash-tag" data-crit="metier">Métier IT</button>
+              <button class="dash-tag" data-crit="age">Tranche d'âge</button>
+              <button class="dash-tag" data-crit="source">Source de trafic</button>
+              <button class="dash-tag" data-crit="duree">Durée de visionnage</button>
+              <button class="dash-tag" data-crit="contenu">Type de contenu</button>
+              <button class="dash-tag" data-crit="reseau">Réseau / connexion</button>
+              <button class="dash-tag" data-crit="langue">Langue</button>
+              <button class="dash-tag" data-crit="genre">Genre</button>
+            </div>
+            <div class="dash-criteria-list" id="dashCriteriaList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 : INTERVIEW MODE ============ -->
+  <section class="section interview-studio" id="interview">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ 02 — MODE INTERVIEW</p>
+      <h2 class="section-title reveal-line">Un bouton, <em>et le plateau devient une interview.</em></h2>
+      <p class="body reveal" style="max-width:640px;margin-bottom:48px;">Dès l'activation, le studio bascule automatiquement en disposition multi-intervenants : le bandeau (lower third) est éditable en direct, et la mise en avant d'un, deux ou plusieurs interlocuteurs s'ajuste toute seule selon qui prend la parole.</p>
+
+      <div class="interview-shell reveal">
+        <div class="interview-toolbar">
+          <button class="interview-mode-btn" id="interviewToggle">
+            <span class="rec-dot"></span>
+            <span id="interviewToggleLabel">Passer en mode interview</span>
+          </button>
+          <div class="interview-status" id="interviewStatus">Mode plateau simple</div>
+        </div>
+
+        <div class="interview-stage" id="interviewStage">
+          <div class="interview-grid" id="interviewGrid">
+            <div class="interview-tile active" data-speaker="0">
+              <div class="tile-fill tile-a"></div>
+              <p class="tile-name">Yan T. — Fondateur IRIS CORP</p>
+              <span class="tile-mic on"></span>
+            </div>
+            <div class="interview-tile" data-speaker="1">
+              <div class="tile-fill tile-b"></div>
+              <p class="tile-name">Invité·e — Expert Cloud</p>
+              <span class="tile-mic"></span>
+            </div>
+            <div class="interview-tile" data-speaker="2">
+              <div class="tile-fill tile-c"></div>
+              <p class="tile-name">Invité·e — Dev Full-Stack</p>
+              <span class="tile-mic"></span>
+            </div>
+          </div>
+          <div class="lower-third" id="lowerThird">
+            <div class="lt-accent"></div>
+            <div class="lt-text">
+              <p class="lt-title" id="ltTitle" contenteditable="true" spellcheck="false">Yan T.</p>
+              <p class="lt-sub" id="ltSub" contenteditable="true" spellcheck="false">Fondateur — IRIS CORP</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="interview-hint">💡 Le bandeau ci-dessus est éditable : cliquez sur le nom ou la fonction pour le modifier. En mode interview, la disposition (1, 2 ou 3 cadres) change automatiquement selon la prise de parole simulée.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3 : WORLD FLOWS MAP ============ -->
+  <section class="section world-flows" id="flows">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal light">/ 03 — CARTE MONDIALE</p>
+      <h2 class="section-title light reveal-line">Les flux mondiaux <em>du numérique, en direct.</em></h2>
+      <p class="body light reveal" style="max-width:680px;margin-bottom:28px;">Continents, pays, villes, quartiers, domaines et informaticiens en mobilité — explorez la donnée du marché IT mondial, du macro au micro.</p>
+
+      <div class="flows-toolbar reveal">
+        <div class="flows-filters" id="flowsFilters">
+          <button class="flows-filter active" data-continent="all">Tous</button>
+          <button class="flows-filter" data-continent="Afrique">Afrique</button>
+          <button class="flows-filter" data-continent="Europe">Europe</button>
+          <button class="flows-filter" data-continent="Amérique">Amérique</button>
+          <button class="flows-filter" data-continent="Moyen-Orient">Moyen-Orient</button>
+          <button class="flows-filter" data-continent="Asie">Asie</button>
+          <button class="flows-filter" data-continent="Océanie">Océanie</button>
+        </div>
+        <div class="flows-search">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="flowsSearch" placeholder="Chercher un pays, une ville…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="flows-shell reveal">
+        <div class="flows-map-wrap">
+          <svg viewBox="0 0 1000 500" class="flows-map" id="flowsMap" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="flows-tooltip" id="flowsTooltip"></div>
+          <p class="flows-count" id="flowsCount"></p>
+        </div>
+
+        <div class="flows-panel" id="flowsPanel">
+          <!-- Global view -->
+          <div class="flows-view flows-view-global" id="flowsGlobalView">
+            <div class="flows-kpis">
+              <div class="flows-kpi">
+                <p class="fk-label">Demandes actives</p>
+                <p class="fk-value" id="flowsDemandTotal">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Informaticiens mobiles</p>
+                <p class="fk-value" id="flowsMobileTotal">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Pays actifs</p>
+                <p class="fk-value" id="flowsCountriesTotal">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Croissance moy. 12 mois</p>
+                <p class="fk-value" id="flowsGrowthTotal">—</p>
+              </div>
+            </div>
+            <p class="flows-chart-title">Top domaines recherchés — monde</p>
+            <div class="flows-domain-bars" id="flowsDomainBars"></div>
+            <p class="flows-chart-title">Légende</p>
+            <div class="flows-legend">
+              <div><span class="dot-legend region"></span> Pôle de demande</div>
+              <div><span class="dot-legend arc"></span> Flux de mobilité IT</div>
+              <div><span class="dot-legend hq"></span> Siège IRIS CORP — Douala</div>
+            </div>
+            <p class="flows-hint">👆 Cliquez sur un point de la carte pour explorer un pays, une ville et ses informaticiens.</p>
+          </div>
+
+          <!-- Detail view (city/country) -->
+          <div class="flows-view flows-view-detail" id="flowsDetailView">
+            <button class="flows-back" id="flowsBack">← Vue mondiale</button>
+            <p class="fd-continent" id="fdContinent">Afrique</p>
+            <h3 class="fd-city" id="fdCity">Douala</h3>
+            <p class="fd-country" id="fdCountry">Cameroun</p>
+
+            <div class="flows-kpis">
+              <div class="flows-kpi">
+                <p class="fk-label">Intensité de la demande</p>
+                <p class="fk-value" id="fdDemand">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Mobilité</p>
+                <p class="fk-value" id="fdMobility">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Croissance 12 mois</p>
+                <p class="fk-value" id="fdGrowth">—</p>
+              </div>
+              <div class="flows-kpi">
+                <p class="fk-label">Freelances actifs</p>
+                <p class="fk-value" id="fdFreelancers">—</p>
+              </div>
+            </div>
+
+            <p class="flows-chart-title">Domaines dominants</p>
+            <div class="flows-domain-bars" id="fdDomainBars"></div>
+
+            <p class="flows-chart-title">Informaticiens en activité</p>
+            <div class="fd-people" id="fdPeople"></div>
+
+            <div id="fdNeighborhoodsWrap" class="fd-neighborhoods-wrap" style="display:none;">
+              <p class="flows-chart-title">Quartiers actifs</p>
+              <div class="fd-neighborhoods" id="fdNeighborhoods"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 4 : RUNWAY OF TECH LEGENDS ============ -->
+  <section class="section legends-runway" id="legends">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ 04 — GALERIE</p>
+      <h2 class="section-title reveal-line">Les légendes qui ont <em>habillé l'informatique.</em></h2>
+      <p class="body reveal" style="max-width:640px;margin-bottom:16px;">Comme un défilé de mode, les pionniers et pionnières de notre industrie prennent le podium — une révérence à celles et ceux qui ont dessiné le numérique d'aujourd'hui.</p>
+    </div>
+
+    <div class="runway-stage">
+      <div class="runway-spotlight"></div>
+      <div class="runway-track" id="runwayTrack"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html">Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+<script src="assets/direct-init.js"></script>
+</body>
+</html>

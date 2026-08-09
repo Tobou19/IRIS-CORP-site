@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarifs & Paiement — IRIS CORP</title>
+<meta name="description" content="Découvrez nos moyens de paiement (Orange Money, MTN MoMo, virement UBA) par type de projet et demandez votre devis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover>Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html" data-hover class="active-nav">Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover>À propos</a>
+      <a href="reseau.html" data-hover>Réseau</a>
+      <a href="contact.html" data-hover>Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero" style="min-height:50vh;">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>Tarifs & paiement</p>
+      <h1 class="inner-title reveal-line">Une tarification <em>sur mesure</em>,<br>des paiements simples.</h1>
+      <p class="hero-sub reveal-line">Chaque projet a sa propre complexité — le tarif est donc établi sur devis. Choisissez votre type de projet pour découvrir les moyens de paiement disponibles.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ CHOISISSEZ VOTRE TYPE DE PROJET</p>
+      <h2 class="section-title reveal">Pour quel projet souhaitez-vous un devis ?</h2>
+      <div class="type-cards">
+        <button class="type-card reveal" data-type="web" data-hover>
+          <h3>Sites web</h3>
+          <p>Vitrine, institutionnel ou e-commerce.</p>
+          <span class="type-card-cta">Voir les options de paiement →</span>
+        </button>
+        <button class="type-card reveal" data-type="mobile" data-hover>
+          <h3>Applications mobiles</h3>
+          <p>Android, iOS ou cross-platform.</p>
+          <span class="type-card-cta">Voir les options de paiement →</span>
+        </button>
+        <button class="type-card reveal" data-type="logiciel" data-hover>
+          <h3>Logiciels métiers</h3>
+          <p>Gestion, comptabilité, production.</p>
+          <span class="type-card-cta">Voir les options de paiement →</span>
+        </button>
+        <button class="type-card reveal" data-type="jeu" data-hover>
+          <h3>Jeux vidéo</h3>
+          <p>Du concept au développement complet.</p>
+          <span class="type-card-cta">Voir les options de paiement →</span>
+        </button>
+        <button class="type-card reveal" data-type="plateforme" data-hover>
+          <h3>Plateformes diverses</h3>
+          <p>Marketplaces, outils collaboratifs, systèmes internes.</p>
+          <span class="type-card-cta">Voir les options de paiement →</span>
+        </button>
+      </div>
+
+      <div class="payment-panel" id="paymentPanel">
+        <div class="payment-panel-head">
+          <p class="eyebrow-mono light" style="margin:0;">/ MOYENS DE PAIEMENT — <span id="paymentPanelType">Sites web</span></p>
+          <button class="payment-panel-close" id="paymentPanelClose" aria-label="Fermer">✕</button>
+        </div>
+        <div class="payment-methods">
+          <div class="payment-method">
+            <div class="payment-method-icon">🟠</div>
+            <h4>Orange Money</h4>
+            <p class="payment-value" id="pmOrange">688 758 020</p>
+            <button class="btn-copy" data-copy="688 758 020" data-hover>Copier le numéro</button>
+          </div>
+          <div class="payment-method">
+            <div class="payment-method-icon">🟡</div>
+            <h4>MTN Mobile Money</h4>
+            <p class="payment-value" id="pmMtn">653 697 962</p>
+            <button class="btn-copy" data-copy="653 697 962" data-hover>Copier le numéro</button>
+          </div>
+          <div class="payment-method">
+            <div class="payment-method-icon">🏦</div>
+            <h4>Virement bancaire</h4>
+            <p class="payment-value">UBA — IBAN 5344 0003 3795 6019<br><span style="color:var(--gray);font-size:13px;">Titulaire : TOBOU DJILA YAN XAVIER</span></p>
+            <button class="btn-copy" data-copy="5344 0003 3795 6019" data-hover>Copier l'IBAN</button>
+          </div>
+        </div>
+        <p class="payment-note">Les modalités de paiement (acompte à la commande, solde à la livraison) sont définies ensemble lors de l'établissement de votre devis.</p>
+        <a href="#" class="btn btn-fill" id="paymentPanelCta" data-hover>Demander un devis pour ce projet →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section who">
+    <div class="wrap who-grid">
+      <div class="who-label"><p class="eyebrow-mono reveal">/ BON À SAVOIR</p></div>
+      <div class="who-content">
+        <p class="body reveal">Le montant de votre projet dépend de sa complexité, du délai souhaité et des fonctionnalités demandées. Après votre demande de devis, notre équipe revient vers vous rapidement avec une proposition claire — avant tout engagement.</p>
+        <p class="body reveal">Aucun paiement n'est requis avant validation commune du devis et des modalités.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+</body>
+</html>

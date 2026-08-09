@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — IRIS CORP</title>
+<meta name="description" content="Contactez IRIS CORP pour démarrer votre projet numérique ou rejoindre notre réseau d'informaticiens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover>Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html" data-hover>Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover>À propos</a>
+      <a href="reseau.html" data-hover>Réseau</a>
+      <a href="contact.html" data-hover class="active-nav">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero" style="min-height:44vh;">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>Contact</p>
+      <h1 class="inner-title reveal-line">Démarrons <em>votre projet.</em></h1>
+      <p class="hero-sub reveal-line">Un projet numérique en tête ? Décrivez-le-nous, nous revenons vers vous rapidement avec le bon profil.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <form class="contact-form contact-page-form reveal" id="contactForm">
+        <div class="form-row"><label>Nom</label><input type="text" name="nom" required></div>
+        <div class="form-row"><label>Email</label><input type="email" name="email" required></div>
+        <div class="form-row"><label>Vous êtes</label>
+          <select name="profil">
+            <option>Porteur de projet</option>
+            <option>Informaticien / freelance</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-row"><label>Type de besoin</label>
+          <select name="besoin">
+            <option>Site web</option>
+            <option>Application mobile</option>
+            <option>Logiciel métier</option>
+            <option>Jeu vidéo</option>
+            <option>Plateforme</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-row"><label>Votre message</label><textarea name="message" rows="5" required placeholder="Décrivez votre projet, votre budget indicatif, vos délais…"></textarea></div>
+        <button type="submit" class="btn btn-fill" data-hover>Envoyer la demande</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+
+      <div class="reveal">
+        <div class="contact-info-item">
+          <h4>Basé à</h4>
+          <p>Douala, Cameroun — projets au Cameroun, en Afrique et à l'international</p>
+        </div>
+        <div class="contact-info-item">
+          <h4>Un projet, une candidature ?</h4>
+          <p>Que vous soyez porteur de projet ou informaticien, un seul formulaire, une seule équipe pour vous répondre.</p>
+        </div>
+        <div class="contact-info-item">
+          <h4>Délai de réponse</h4>
+          <p>Nous revenons vers vous rapidement pour cadrer votre besoin ou votre profil.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rejoindre le réseau — IRIS CORP</title>
+<meta name="description" content="Informaticien au Cameroun ou à l'international ? Rejoignez le réseau IRIS CORP et accédez à des missions flexibles et rémunérées.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <svg class="loader-mark" viewBox="0 0 100 100" width="72" height="72">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#17BEB0" stroke-width="1.5" stroke-dasharray="264" stroke-dashoffset="264" id="loaderCircle"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="services.html" data-hover>Services</a>
+      <a href="realisations.html" data-hover>Réalisations</a>
+      <a href="creations.html" data-hover>Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html" data-hover>Tarifs</a>
+      <a href="ressources.html" data-hover>Ressources</a>
+      <a href="a-propos.html" data-hover>À propos</a>
+      <a href="reseau.html" data-hover class="active-nav">Réseau</a>
+      <a href="contact.html" data-hover>Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-outline nav-cta" data-hover>Démarrer un projet</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="services.html"><span class="mn-num">01</span>Services</a>
+  <a href="realisations.html"><span class="mn-num">02</span>Réalisations</a>
+  <a href="creations.html"><span class="mn-num">03</span>Créations</a>
+  <a href="direct.html"><span class="mn-num">04</span>Direct</a>
+  <a href="tarifs.html"><span class="mn-num">05</span>Tarifs</a>
+  <a href="ressources.html"><span class="mn-num">06</span>Ressources</a>
+  <a href="a-propos.html"><span class="mn-num">07</span>À propos</a>
+  <a href="reseau.html"><span class="mn-num">08</span>Rejoindre le réseau</a>
+  <a href="contact.html"><span class="mn-num">09</span>Contact</a>
+  <div class="mobile-nav-social">
+    <a href="https://wa.me/237688758020" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://linkedin.com/company/iriscorp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com/iriscorp" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://instagram.com/iriscorp" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main>
+  <section class="inner-hero">
+    <canvas id="network" class="network-canvas"></canvas>
+    <div class="hero-vignette"></div>
+    <div class="inner-hero-inner">
+      <p class="eyebrow reveal-line"><span class="dot"></span>Pour les informaticiens</p>
+      <h1 class="inner-title reveal-line">Votre talent, <em>vos conditions.</em></h1>
+      <p class="hero-sub reveal-line">Vous êtes informaticien, au Cameroun ou ailleurs dans le monde ? Mettez votre compétence au service de projets concrets, en toute liberté.</p>
+    </div>
+  </section>
+
+  
+  <section class="section profiles-section">
+    <div class="wrap">
+      <p class="eyebrow-mono reveal">/ LES PROFILS DE NOTRE RÉSEAU</p>
+      <h2 class="section-title reveal">Des experts pour chaque besoin</h2>
+      <p class="body reveal" style="max-width:640px;margin-top:-30px;margin-bottom:50px;">Silhouettes volontairement anonymes — nos informaticiens sont des personnes réelles, mais chaque profil ci-dessous représente avant tout un domaine de compétence que vous pouvez solliciter.</p>
+      <div class="profiles-grid">
+        <div class="profile-card reveal-dir dir-left">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg0" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#17BEB0"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#6C5CE7"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="38" r="26" fill="url(#bg0)" opacity="0.92"/>
+          <path d="M40 60 Q40 78 60 78 Q80 78 80 60 L80 68 Q100 78 108 110 L12 110 Q20 78 40 68 Z" fill="url(#bg0)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 14 L60 24 M50 20 L54 26 M70 20 L66 26"/>
+            <circle cx="60" cy="24" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Développeur Full-Stack</h4>
+          <p>Conçoit vos applications de bout en bout : interface, serveur, base de données.</p>
+        </div>
+        <div class="profile-card reveal-dir dir-right">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6C5CE7"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#17BEB0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="36" r="24" fill="url(#bg1)" opacity="0.92"/>
+          <path d="M32 62 Q32 76 60 76 Q88 76 88 62 L92 66 Q112 76 116 110 L4 110 Q8 76 28 66 Z" fill="url(#bg1)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 12 L60 22 M48 18 L53 25 M72 18 L67 25"/>
+            <circle cx="60" cy="22" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Experte Cybersécurité</h4>
+          <p>Audite, protège et sécurise vos systèmes et données sensibles.</p>
+        </div>
+        <div class="profile-card reveal-dir dir-down">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#17BEB0"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#6C5CE7"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="38" r="26" fill="url(#bg2)" opacity="0.92"/>
+          <path d="M40 60 Q40 78 60 78 Q80 78 80 60 L80 68 Q100 78 108 110 L12 110 Q20 78 40 68 Z" fill="url(#bg2)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 14 L60 24 M50 20 L54 26 M70 20 L66 26"/>
+            <circle cx="60" cy="24" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Data Scientist / IA</h4>
+          <p>Transforme vos données en décisions, automatise avec l'intelligence artificielle.</p>
+        </div>
+        <div class="profile-card reveal-dir dir-up">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6C5CE7"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#17BEB0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="36" r="24" fill="url(#bg3)" opacity="0.92"/>
+          <path d="M32 62 Q32 76 60 76 Q88 76 88 62 L92 66 Q112 76 116 110 L4 110 Q8 76 28 66 Z" fill="url(#bg3)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 12 L60 22 M48 18 L53 25 M72 18 L67 25"/>
+            <circle cx="60" cy="22" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Ingénieur Cloud & DevOps</h4>
+          <p>Déploie, héberge et fait évoluer votre infrastructure en continu.</p>
+        </div>
+        <div class="profile-card reveal-dir dir-diag">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#17BEB0"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#6C5CE7"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="38" r="26" fill="url(#bg4)" opacity="0.92"/>
+          <path d="M40 60 Q40 78 60 78 Q80 78 80 60 L80 68 Q100 78 108 110 L12 110 Q20 78 40 68 Z" fill="url(#bg4)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 14 L60 24 M50 20 L54 26 M70 20 L66 26"/>
+            <circle cx="60" cy="24" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Designer UI/UX</h4>
+          <p>Pense l'expérience utilisateur pour des interfaces claires et engageantes.</p>
+        </div>
+        <div class="profile-card reveal-dir dir-diag2">
+          <div class="profile-avatar"><svg viewBox="0 0 120 130" class="bust-svg">
+          <defs>
+            <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6C5CE7"/><stop offset="55%" stop-color="#1A233E"/><stop offset="100%" stop-color="#17BEB0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="36" r="24" fill="url(#bg5)" opacity="0.92"/>
+          <path d="M32 62 Q32 76 60 76 Q88 76 88 62 L92 66 Q112 76 116 110 L4 110 Q8 76 28 66 Z" fill="url(#bg5)" opacity="0.92"/>
+          <g stroke="#3FE0D0" stroke-width="0.6" opacity="0.55" fill="none">
+            <path d="M60 12 L60 22 M48 18 L53 25 M72 18 L67 25"/>
+            <circle cx="60" cy="22" r="2" fill="#3FE0D0" stroke="none"/>
+          </g>
+        </svg></div>
+          <h4>Product Manager</h4>
+          <p>Cadre, priorise et pilote votre projet du cahier des charges à la livraison.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section benefits">
+    <div class="wrap reseau-hero-grid">
+      <div>
+        <p class="eyebrow-mono reveal light">/ POURQUOI REJOINDRE IRIS CORP</p>
+        <div class="reseau-benefits">
+          <div class="reseau-benefit reveal">
+            <span class="num">01</span>
+            <div><h4>Liberté</h4><p>Travaillez à distance, sans être soumis aux contraintes classiques d'un poste salarié.</p></div>
+          </div>
+          <div class="reseau-benefit reveal">
+            <span class="num">02</span>
+            <div><h4>Flexibilité</h4><p>Choisissez vos missions selon vos compétences, votre temps et vos disponibilités.</p></div>
+          </div>
+          <div class="reseau-benefit reveal">
+            <span class="num">03</span>
+            <div><h4>Revenu</h4><p>Générez un revenu freelance depuis chez vous, en local comme à l'international.</p></div>
+          </div>
+          <div class="reseau-benefit reveal">
+            <span class="num">04</span>
+            <div><h4>Opportunités</h4><p>Accédez à des opportunités locales et internationales, sans quitter le Cameroun pour les saisir.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="apply-card reveal">
+        <h3>Rejoindre le réseau</h3>
+        <form class="contact-form" id="applyForm">
+          <div class="form-row"><label>Nom complet</label><input type="text" name="nom" required></div>
+          <div class="form-row"><label>Email</label><input type="email" name="email" required></div>
+          <div class="form-row"><label>Domaine d'expertise</label>
+            <select name="domaine">
+              <option>Développement web</option>
+              <option>Développement mobile</option>
+              <option>Logiciels métiers</option>
+              <option>Jeux vidéo</option>
+              <option>Cloud / DevOps</option>
+              <option>Cybersécurité</option>
+              <option>IA / Data</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-row"><label>Localisation</label><input type="text" name="localisation" placeholder="Ville, pays"></div>
+          <div class="form-row"><label>Votre profil en quelques mots</label><textarea name="message" rows="3" placeholder="Expérience, technologies, disponibilité…"></textarea></div>
+          <button type="submit" class="btn btn-fill" data-hover>Envoyer ma candidature</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="pull-quote-section">
+    <div class="wrap">
+      <p class="pull-quote reveal">« Le talent est partout. Les opportunités, elles, ne le sont pas encore. »</p>
+      <p class="pull-quote-attr reveal">— IRIS CORP</p>
+    </div>
+  </section>
+
+  <section class="section who">
+    <div class="wrap who-grid">
+      <div class="who-label"><p class="eyebrow-mono reveal">/ ET APRÈS ?</p></div>
+      <div class="who-content">
+        <p class="lead reveal">Une fois votre profil reçu, notre équipe l'étudie et vous recontacte pour évaluer les missions les plus adaptées à vos compétences.</p>
+        <p class="body reveal">Chaque mission confiée est encadrée du cadrage à la livraison, avec un accompagnement humain à chaque étape — pour que vous puissiez vous concentrer sur ce que vous faites de mieux : coder, créer, livrer.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/logo-horizontal-white.png" alt="IRIS CORP" class="footer-logo">
+    <p class="footer-tag">Connecter les compétences, concrétiser les projets, faire grandir le numérique au Cameroun et au-delà.</p>
+    <nav class="footer-nav">
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="creations.html">Créations</a>
+      <a href="direct.html" data-hover>Direct</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="reseau.html">Rejoindre le réseau</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-legal">© <span id="year"></span> IRIS CORP — Experts IT & Solutions Globales. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="assets/scene-init.js"></script>
+</body>
+</html>
